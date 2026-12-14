@@ -3,7 +3,7 @@ id = "github.com/bamdaniyanaresh-png/YOUR_REPO"
 version = "0.1.0"
 
 [info]
-name = "Proximity Voice Chat"
+name = "Proximity-Voice-Chat"
 description = "Proximity Voice Chat for Minecraft Bedrock on LeviLauncher. Connect with friends using room numbers and PIN protection."
 tags = ["utility", "multiplayer"]
 
