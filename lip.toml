@@ -1,5 +1,5 @@
 format = 4
-id = "github.com/bamdaniyanaresh-png/YOUR_REPO"
+id = "github.com/bamdaniyanaresh-png/Proximity-voice-chat-bedrock"
 version = "0.1.0"
 
 [info]
@@ -13,4 +13,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://github.com/bamdaniyanaresh-png/Proximity-voice-chat-bedrock"]
+urls = ["https://github.com/bamdaniyanaresh-png/Proximity-voice-chat-bedrock/releases/download/v0.1.0/YOUR-FILE-NAME.mcmod"]
