@@ -4,13 +4,13 @@ An Android Native Voice Chat Mod for LeviLauncher
 
 Bring proximity voice chat to Minecraft Bedrock Edition on Android. Talk with your friends directly inside Minecraft using a Room Number and PIN system, powered by an Opus audio codec and a UDP relay server.
 
-Developed by Naresh Gaming.
+Developed by Naresh Gaming
 
 ---
 
 📖 About the Project
 
-Proximity Voice Chat is an experimental Android native mod designed for Minecraft Bedrock Edition running through LeviLauncher.
+Proximity Voice Chat is an experimental Android native mod designed for Minecraft Bedrock Edition running through LeviLauncher
 
 The project connects players through a voice relay server. Players can join the same voice room using a Room Number and optional PIN, allowing them to communicate without relying on external voice chat applications.
 
@@ -18,16 +18,16 @@ The goal is to bring a Java-style voice chat experience to Minecraft Bedrock mob
 
 ✨ Features
 
-- 🎤 In-game microphone support.
-- 🔊 Real-time voice communication.
-- 📡 UDP-based voice relay server.
-- 🎧 Opus audio encoding and decoding.
-- 👥 Room-based multiplayer voice chat.
-- 🔐 PIN protection for private rooms.
-- 📍 Proximity-based voice volume.
-- 🎚️ Individual player volume controls.
-- 🔇 Microphone and Deafen controls.
-- 📱 Android ARM64 native support.
+- 🎤 In-game microphone support
+- 🔊 Real-time voice communication
+- 📡 UDP-based voice relay server
+- 🎧 Opus audio encoding and decoding
+- 👥 Room-based multiplayer voice chat
+- 🔐 PIN protection for private rooms
+- 📍 Proximity-based voice volume
+- 🎚️ Individual player volume controls
+- 🔇 Microphone and Deafen controls
+- 📱 Android ARM64 native support
 
 ⚙️ How It Works
 
@@ -55,12 +55,12 @@ The mod reads player position from the game and uses distance information to con
 
 Proximity System
 
-- Full voice volume up to 4 blocks.
-- Voice gradually fades with distance.
-- Silent at 48 blocks.
+- Full voice volume up to 4 blocks
+- Voice gradually fades with distance
+- Silent at 48 blocks
 - Players in different dimensions cannot hear each other when position detection is working.
 
-If the game position hook is unavailable on an unsupported version, players in the same room can still hear each other without distance-based separation.
+If the game position hook is unavailable on an unsupported version, players in the same room can still hear each other without distance-based separation
 
 🏗️ Project Components
 
@@ -74,13 +74,13 @@ PIN System| Provides room privacy
 
 📱 Requirements
 
-- Android device with ARM64 support.
-- LeviLauncher Android.
-- Minecraft Bedrock Edition.
-- Microphone permission.
-- Internet connection.
-- A reachable UDP voice relay server.
-- Compatible mod build for your game version.
+- Android device with ARM64 support
+- LeviLauncher Android
+- Minecraft Bedrock Edition
+- Microphone permission
+- Internet connection
+- A reachable UDP voice relay server
+- Compatible mod build for your game version
 
 The currently documented game bridge targets Minecraft 1.26.6X.X. Compatibility with other builds should be tested separately.
 
@@ -149,18 +149,18 @@ TEST| Test position settings
 
 🛠️ Development Status
 
-This project is under active development.
+This project is under active development
 
-The current focus is improving game-version compatibility, voice communication reliability, proximity detection, and the overall multiplayer experience.
+The current focus is improving game-version compatibility, voice communication reliability, proximity detection, and the overall multiplayer experience
 
 Contributions, testing, and technical feedback are welcome.
 
 🤝 Credits and Third-Party Components
 
-- Naresh Gaming — Project development.
-- Opus — Audio codec (BSD-3-Clause).
-- BedrockTools — Game bridge reference (MIT).
-- LeviLauncher Android — Example project structure (Apache-2.0).
+- Naresh Gaming — Project development
+- Opus — Audio codec BSD-3-Clause
+- BedrockTools — Game bridge reference (MIT)
+- LeviLauncher Android — Example project structure (Apache-2.0)
 - preloader-android — Native loading integration.
 
 See "THIRD_PARTY_NOTICES.md" (THIRD_PARTY_NOTICES.md) for additional license information.
