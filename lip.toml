@@ -12,5 +12,5 @@ side = "client"
 platform = "android-arm64"
 
 [[variants."".assets]]
-type = "mcmod"
+type = "levipack"
 urls = ["https://github.com/bamdaniyanaresh-png/Proximity-voice-chat-bedrock"]
