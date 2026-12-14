@@ -1,0 +1,26 @@
+How to use it
+
+ install
+
+It is important for you to install .levipack in Levilauncher. Keep in mind that your game version should be new and you should install the latest pack.
+
+
+1 Give mic permission to your leva launcher from app setting
+2 Start the game and wait and  click on the app icon in the 
+corner or scroll down to turn on the proximity voice chat mode.
+3  Now you will hear the sound once, which means the mode is 
+connected to the server. Now you have to go to the settings of 
+voice chat mode and select the room number. You have 
+to select the room number as per your requirement. Or give the same room number to your friend with whom you want to speak
+4 As soon as your friend selects the room number, you will hear a sound again, 
+which means both of you are in the correct room. If there is no sound, 
+close the game and try again. Keep in mind that the item number should be the same.
+If you need more privacy, a PIN is also provided for this. Select the same room number and PIN on your other devices as well. 
+
+now this time not working old version this pack use letest pack 
+and this mod working with internet data 
+
+support 
+anything problem so contact
+
+ https://youtube.com/@nareshgamingback?si=ggB-SM-F8KeWkn7D
