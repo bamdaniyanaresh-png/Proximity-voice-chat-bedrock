@@ -1,0 +1,7 @@
+{ 
+Name: Proximity Voice Chat.
+Author: Naresh.
+Version: 0.1.0.
+Platform: Android ARM64.
+Type: preload-native
+ }
