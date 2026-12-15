@@ -13,4 +13,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://github.com/bamdaniyanaresh-png/Proximity-voice-chat-bedrock/releases/download/v0.1.0/voice-chat-mod.levipack"]
+urls = ["https://{{id}}/releases/download/v{{version}}/voice-chat-mod.levipack"]
