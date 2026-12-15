@@ -14,4 +14,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://{{id}}/releases/download/v{{version}}/voice-chat-mod..mcmod"]
+urls = ["https://{{id}}/releases/download/v{{version}}/voice-chat-mod.mcmod"]
