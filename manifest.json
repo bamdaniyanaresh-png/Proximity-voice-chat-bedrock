@@ -2,7 +2,7 @@
   "type": "preload-native",
   "name": "Proximity Voice Chat",
   "author": "Naresh",
-  "version": "0.1.0",
+  "version": "0.1.5",
   "entry": "libvoice_chat_mod.so",
   "minecraft_versions": []
 }
